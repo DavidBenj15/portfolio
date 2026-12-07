@@ -7,10 +7,14 @@ import { Accordion, AccordionItem } from "@heroui/accordion";
 const experiences = [
     {
         name: 'SpaceX',
-        title: 'Software Engineer Intern (Incoming)',
+        title: 'Software Engineer Intern',
         location: 'Hawthorne, CA',
         date: 'September 2026 \u2013 December 2026',
-        bullets: []
+        bullets: [
+            'Enabled a 10x Starshield satellite production ramp by designing a distributed data model with cross-database transactions that isolates government-restricted data and controls work permissions for 24K+ users.',
+            'Unified Starshield and SpaceX document search into one Elasticsearch query over 26K+ documents (4x faster, 80 \u2192 20 ms) by building isolated CDC \u2192 Kafka pipelines that keep controlled data segregated.',
+            'Cut load time for SpaceX\'s most-used report (10K+ users, half the company) from 8.8 s to 1.2 s, saving 1,800+ user-hours a year, by migrating it from SSRS to a C#/Angular ERP service and speeding up its slowest query 65x.'
+        ]
     },
     {
         name: 'Meta',
@@ -18,9 +22,10 @@ const experiences = [
         location: 'Burlingame, CA',
         date: 'June 2026 \u2013 August 2026',
         bullets: [
-            'Automated performance tuning for all production wearables LLMs by building a Rust CLI that orchestrates safe deployment cloning, controlled load testing, and automated analysis \u2014 surfacing configurations that improved throughput by up to 124%.',
-            'Accelerated serving config discovery from days to minutes by designing an adaptive agent orchestration system that proposes tuning strategies grounded in live deployment context via read-only tool use, executes experiments, and iterates based on measured results \u2014 converging on optimal serving configs from 170+ parameters.',
-            'Eliminated progress loss across multi-hour tuning experiments and enabled cross-team result sharing by engineering an event-log experiment registry with checkpoint-based resume and queryable trial history.'
+            'Built a Rust CLI that automates LLM performance tuning end-to-end, optimizing latency and throughput for hundreds of Meta\'s production models; orchestrates safe deployment cloning, controlled load testing, and automated analysis.',
+            'Accelerated discovery of potential optimizations from days to minutes by designing a recommendation agent that introspects model architecture and runtime metrics via tool use to propose tailored serving configs from 400+ configurations infeasible to explore manually.',
+            'Eliminated human-in-the-loop iteration between multi-hour load testing trials by building an adaptive agent that identifies performance patterns and combines successful optimizations to autonomously select the next configuration to test.',
+            'Drove adoption by collaborating with model owners to validate token streaming latency optimizations ahead of a new wearables LLM launch; surfaced configurations with up to 124% throughput gains on existing models.'
         ]
     },
     {

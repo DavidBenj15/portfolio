@@ -4,7 +4,6 @@ import { Chip } from "@heroui/chip";
 
 
 const languages = [
-    { name: 'Rust' },
     { name: 'Python' },
     { name: 'TypeScript' },
     { name: 'JavaScript' },
@@ -15,24 +14,23 @@ const languages = [
     { name: 'Java' },
 ]
 
-const aiMl = [
-    { name: 'Vercel AI SDK' },
-    { name: 'pgvector' },
-    { name: 'scikit-learn' },
-    { name: 'Pandas' },
-    { name: 'NumPy' },
-    { name: 'Claude API' },
+const ai = [
+    { name: 'Agentic Systems' },
+    { name: 'LLM Inference Optimization' },
+    { name: 'AI-Assisted Development (Claude Code, Codex)' },
 ]
 
 const infrastructure = [
     { name: 'Kubernetes' },
-    { name: 'Docker' },
+    { name: 'Kafka' },
+    { name: 'Elasticsearch' },
     { name: 'AWS' },
     { name: 'PostgreSQL' },
     { name: 'Redis' },
-    { name: 'Linux/UNIX' },
+    { name: 'MongoDB' },
+    { name: 'Docker' },
     { name: 'GitHub Actions' },
-    { name: 'Nginx' },
+    { name: 'Linux/UNIX' },
 ]
 
 const categories = [
@@ -41,8 +39,8 @@ const categories = [
         skills: languages
     },
     {
-        name: 'AI/ML',
-        skills: aiMl
+        name: 'AI',
+        skills: ai
     },
     {
         name: 'Infrastructure',
